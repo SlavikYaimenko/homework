@@ -1,0 +1,34 @@
+{
+  "tests": [
+    {
+      "name": "node-03-intro",
+      "setup": "cd node-03-intro && npm install",
+      "run": "cd node-03-intro && npm test",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 30,
+      "points": null
+    },
+    {
+      "name": "node-04-http",
+      "setup": "cd node-04-http && npm install",
+      "run": "cd node-04-http && npm test",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 30,
+      "points": null
+    },
+    {
+      "name": "node-05-callback",
+      "setup": "cd node-05-callback && npm install",
+      "run": "cd node-05-callback && npm test",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 30,
+      "points": null
+    }
+  ]
+}

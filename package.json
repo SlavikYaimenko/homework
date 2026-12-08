@@ -1,0 +1,12 @@
+{
+    "name": "03-nodejs-task",
+    "version": "1.0.0",
+    "description": "Node.js task",
+    "main": "index.js",
+    "author": "Viacheslav Yakimenko",
+    "license": "ISC",
+    "dependencies": {
+        "jest": "^29.7.0",
+        "dotenv": "^16.4.7"
+    }
+}

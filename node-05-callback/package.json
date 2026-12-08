@@ -1,0 +1,15 @@
+{
+  "name": "node-05-callback",
+  "version": "1.0.0",
+  "description": "Sum the numbers found in .txt, .csv, .json, and .xml files using Node.js callbacks.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "jest"
+  },
+  "author": "Viacheslav Yakimenko",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.5.0"
+  }
+}
